@@ -1,0 +1,18 @@
+{
+  "name": "song-title-generator",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "shared"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "pipeline": "npm run start --workspace=packages/pipeline",
+    "api": "npm run dev --workspace=packages/api",
+    "web": "npm run dev --workspace=packages/web",
+    "build": "npm run build --workspace=packages/web",
+    "start": "npx tsx packages/api/src/index.ts"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_comment": "Content filter seed data. blocked_words use whole-word matching (regex \\b). blocked_phrases use exact substring matching (case-insensitive). Extend via the blocked_patterns DB table — no code change needed.",
+
+  "blocked_words": [
+    "nigger", "nigga", "kike", "spic", "chink", "gook", "wetback",
+    "faggot", "fag", "dyke", "tranny", "shemale",
+    "cunt", "twat", "cock", "dick", "pussy", "asshole", "motherfucker",
+    "rape", "rapist", "molest", "pedophile", "pedo",
+    "retard", "retarded", "spastic"
+  ],
+
+  "blocked_phrases": [
+    "kill yourself",
+    "commit suicide",
+    "go die",
+    "white power",
+    "white pride",
+    "heil",
+    "14 words",
+    "sieg heil"
+  ],
+
+  "_notes": [
+    "Words like 'kill', 'die', 'sex', 'bitch', 'hell', 'damn' are intentionally NOT blocked",
+    "because they appear in many legitimate and iconic song titles.",
+    "Use the blocked_patterns DB table to add context-specific overrides without redeploying."
+  ]
+}

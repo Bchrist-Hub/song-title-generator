@@ -1,0 +1,24 @@
+{
+  "_comment": "Tonal contrast scores (0-15) between mood pairs. Higher = more contrast = funnier hybrid. Symmetrical.",
+  "distances": {
+    "dark+upbeat":          15,
+    "aggressive+romantic":  15,
+    "aggressive+upbeat":    12,
+    "aggressive+whimsical": 12,
+    "dark+whimsical":       12,
+    "dark+romantic":        10,
+    "melancholic+upbeat":   12,
+    "melancholic+aggressive":10,
+    "melancholic+whimsical": 10,
+    "rebellious+romantic":  10,
+    "rebellious+upbeat":     8,
+    "rebellious+whimsical":  8,
+    "dark+rebellious":       5,
+    "dark+melancholic":      3,
+    "aggressive+rebellious": 3,
+    "romantic+upbeat":       5,
+    "romantic+whimsical":    5,
+    "upbeat+whimsical":      3,
+    "melancholic+romantic":  5
+  }
+}

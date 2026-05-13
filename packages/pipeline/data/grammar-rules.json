@@ -1,0 +1,12 @@
+{
+  "_comment": "Which suffix phrase_types are valid for each prefix phrase_type. Based on the grammar compatibility matrix in DESIGN.md, adjusted for practical hybrid-title generation.",
+  "compatible": {
+    "prep_phrase":    ["noun_phrase", "standalone_noun", "compound"],
+    "verb_phrase":    ["noun_phrase", "standalone_noun", "adjective", "compound"],
+    "imperative":     ["noun_phrase", "verb_phrase", "standalone_noun", "compound"],
+    "adjective":      ["noun_phrase", "standalone_noun"],
+    "noun_phrase":    ["standalone_noun", "verb_phrase"],
+    "compound":       ["verb_phrase", "standalone_noun", "noun_phrase"],
+    "standalone_noun":["noun_phrase", "standalone_noun", "compound", "verb_phrase"]
+  }
+}
